@@ -10,9 +10,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3d-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-3d-light.svg" />
-  <img alt="3D isometric contribution terrain with hopping voxel explorer" src="./assets/contrib-3d-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/wcycn/wcycn@main/assets/contrib-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/wcycn/wcycn@main/assets/contrib-3d-light.svg" />
+  <img alt="3D isometric contribution terrain with hopping voxel explorer" src="https://cdn.jsdelivr.net/gh/wcycn/wcycn@main/assets/contrib-3d-light.svg" width="100%" />
 </picture>
 
 </div>
