@@ -484,7 +484,7 @@
         <path d="M1,8 L25,8 C24,17 19,21 13,21 C7,21 2,17 1,8 Z" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
         <line x1="8" y1="21" x2="18" y2="21" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
       </g>
-      <text x="70" y="331" class="t-sub" font-weight="600">662 contributions</text>
+      <text x="70" y="331" class="t-sub" font-weight="600">664 contributions</text>
       <text x="70" y="346" class="t-muted">in the last year</text>
       <text x="66" y="371" class="t-muted">Less</text>
     <rect x="98" y="362" width="11" height="11" rx="2.5" fill="#1d273b" stroke="#161e2f" stroke-width="0.7"/>
@@ -867,7 +867,7 @@
     <g><polygon points="770.89,338.17 781.60,342.76 781.60,362.39 770.89,357.80" fill="#172d6e"/><polygon points="781.60,342.76 792.31,338.17 792.31,357.80 781.60,362.39" fill="#112154"/><polygon points="781.60,333.58 792.31,338.17 781.60,342.76 770.89,338.17" fill="#1e3a8a" stroke="rgba(255,255,255,0.16)" stroke-width="0.45"/></g>
     <g><polygon points="758.29,346.10 769.00,350.69 769.00,367.79 758.29,363.20" fill="#172d6e"/><polygon points="769.00,350.69 779.71,346.10 779.71,363.20 769.00,367.79" fill="#112154"/><polygon points="769.00,341.51 779.71,346.10 769.00,350.69 758.29,346.10" fill="#1e3a8a" stroke="rgba(255,255,255,0.16)" stroke-width="0.45"/></g>
     <g><polygon points="745.69,347.03 756.40,351.62 756.40,373.19 745.69,368.60" fill="#172d6e"/><polygon points="756.40,351.62 767.11,347.03 767.11,368.60 756.40,373.19" fill="#112154"/><polygon points="756.40,342.44 767.11,347.03 756.40,351.62 745.69,347.03" fill="#1e3a8a" stroke="rgba(255,255,255,0.16)" stroke-width="0.45"/></g>
-    <g><polygon points="733.09,335.71 743.80,340.30 743.80,378.59 733.09,374.00" fill="#1d4ed8"/><polygon points="743.80,340.30 754.51,335.71 754.51,374.00 743.80,378.59" fill="#173db0"/><polygon points="743.80,331.12 754.51,335.71 743.80,340.30 733.09,335.71" fill="#2563eb" stroke="rgba(255,255,255,0.16)" stroke-width="0.45"/></g>
+    <g><polygon points="733.09,334.38 743.80,338.97 743.80,378.59 733.09,374.00" fill="#1d4ed8"/><polygon points="743.80,338.97 754.51,334.38 754.51,374.00 743.80,378.59" fill="#173db0"/><polygon points="743.80,329.79 754.51,334.38 743.80,338.97 733.09,334.38" fill="#2563eb" stroke="rgba(255,255,255,0.16)" stroke-width="0.45"/></g>
     </g>
     <g id="landing-glows">
     <polygon points="214.60,88.64 225.31,93.23 214.60,97.82 203.89,93.23" fill="#93c5fd" style="opacity:0;animation:gl0 18.40s linear infinite"/>
