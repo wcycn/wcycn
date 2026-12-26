@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Generate 3D Voxel Hopper
 
 on:
   schedule:
@@ -7,6 +7,9 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "assets/**"
+      - "README.md"
 
 permissions:
   contents: write
@@ -16,18 +19,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate Snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+      - uses: actions/checkout@v4
 
-      - name: Push snake to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - uses: actions/setup-python@v5
         with:
-          target_branch: output
-          build_dir: dist
+          python-version: "3.11"
+
+      - name: Render 3D contribution terrain + hopping voxel explorer
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_3d_hopper.py assets
+
+      - name: Commit updated SVGs to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contrib-3d-light.svg assets/contrib-3d-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update 3D voxel contribution diorama [skip ci]"
+            git push
+          fi
