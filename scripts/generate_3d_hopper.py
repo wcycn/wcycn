@@ -415,19 +415,10 @@ def render_svg(weeks: list[list[dict]], total_contribs: int, theme_name: str, sp
       <circle class="twk" cx="556" cy="134" r="1.8" fill="{th["accent"]}"/>
     </g>
 
-    <!-- Top-right editorial profile info block (fills upper-right whitespace cleanly) -->
-    <g id="profile-info" transform="translate(866, 46)" text-anchor="end">
+    <!-- Top-right clean profile header (no research area tags) -->
+    <g id="profile-info" transform="translate(866, 54)" text-anchor="end">
       <text x="0" y="0" class="t-title">Chenyu Wang</text>
-      <text x="0" y="21" class="t-sub">Zhejiang University  ·  wcylab.cn</text>
-      <!-- Research direction pills -->
-      <g transform="translate(0, 36)">
-        <rect x="-288" y="0" width="102" height="22" rx="11" fill="{th["pill_bg"]}" stroke="{th["pill_stroke"]}" stroke-width="0.9"/>
-        <text x="-237" y="14.5" text-anchor="middle" class="t-pill">4D World Models</text>
-        <rect x="-178" y="0" width="90" height="22" rx="11" fill="{th["pill_bg"]}" stroke="{th["pill_stroke"]}" stroke-width="0.9"/>
-        <text x="-133" y="14.5" text-anchor="middle" class="t-pill">3D Perception</text>
-        <rect x="-80" y="0" width="80" height="22" rx="11" fill="{th["pill_bg"]}" stroke="{th["pill_stroke"]}" stroke-width="0.9"/>
-        <text x="-40" y="14.5" text-anchor="middle" class="t-pill">AI Systems</text>
-      </g>
+      <text x="0" y="22" class="t-sub">Zhejiang University  ·  wcylab.cn</text>
     </g>
 
     <!-- Bottom-left decorative corner: origami whale + rice bowl easter egg + legend -->
