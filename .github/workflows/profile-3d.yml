@@ -25,18 +25,30 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Render 3D contribution terrain + hopping voxel explorer
+      - name: Render 3D contribution terrain + DeepSeek-chan hopper
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: python scripts/generate_3d_hopper.py assets
 
-      - name: Commit updated SVGs to main
+      - name: Commit updated SVGs and refresh README cache key
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/contrib-3d-light.svg assets/contrib-3d-dark.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Update 3D voxel contribution diorama [skip ci]"
+            VER=$(date -u +%Y%m%d%H%M%S)
+            cat > README.md << EOF
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/wcycn/wcycn@main/assets/contrib-3d-dark.svg?v=${VER}" />
+            <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/wcycn/wcycn@main/assets/contrib-3d-light.svg?v=${VER}" />
+            <img alt="3D contribution diorama" src="https://cdn.jsdelivr.net/gh/wcycn/wcycn@main/assets/contrib-3d-light.svg?v=${VER}" width="100%" />
+          </picture>
+          EOF
+            sed -i 's/^          //' README.md
+            git add README.md
+            git commit -m "Update 3D contribution diorama [skip ci]"
             git push
+            curl -s "https://purge.jsdelivr.net/gh/wcycn/wcycn@main/assets/contrib-3d-light.svg" >/dev/null || true
+            curl -s "https://purge.jsdelivr.net/gh/wcycn/wcycn@main/assets/contrib-3d-dark.svg" >/dev/null || true
           fi
