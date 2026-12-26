@@ -1,24 +1,18 @@
+<div align="center">
+
 ### Hi, I'm Chenyu Wang 👋
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wcycn/wcycn/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wcycn/wcycn/output/github-snake.svg">
-    <img alt="github snake animation" src="https://raw.githubusercontent.com/wcycn/wcycn/output/github-snake.svg">
-  </picture>
+<p>
+  <a href="https://wcylab.cn">
+    <img alt="Website" src="https://img.shields.io/badge/wcylab.cn-0f766e?style=flat-square&logo=googlechrome&logoColor=white" />
+  </a>
+  <img alt="Zhejiang University" src="https://img.shields.io/badge/Zhejiang%20University-1e3a8a?style=flat-square" />
 </p>
 
-<!--
-**wcycn/wcycn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3d-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-3d-light.svg" />
+  <img alt="3D isometric contribution terrain with hopping voxel explorer" src="./assets/contrib-3d-light.svg" width="100%" />
+</picture>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
